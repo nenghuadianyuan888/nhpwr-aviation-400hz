@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://400hz.nhpwr.com/sitemap.xml
+Sitemap: https://400hz.nhpwr.com/en/sitemap.xml

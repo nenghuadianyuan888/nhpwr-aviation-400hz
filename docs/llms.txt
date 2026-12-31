@@ -1,0 +1,21 @@
+# 能华中频电源 (400hz.nhpwr.com)
+
+> 济南能华提供115V400Hz航空中频电源、400Hz中频静变电源、航空逆变器、航空变流器、TRU整流电源与400Hz转220V/380V变频器，覆盖5kVA~200kVA。
+
+## 产品分类
+- 115V400Hz中频静变电源: https://400hz.nhpwr.com/category/400hz-static.html — IGBT 静变式 400Hz 电源，单相/三相 115V/200V，5kVA~200kVA，低 THD、低噪声。
+- 400Hz旋转变频机组: https://400hz.nhpwr.com/category/400hz-rotary.html — 电动发电机组式 400Hz 电源，抗冲击能力强，适用于恶劣环境与老旧机型。
+- 航空逆变器（DC-AC）: https://400hz.nhpwr.com/category/aviation-inverter.html — DC 28V/270V/540V 转 AC 115V 400Hz 或 AC 220V 50Hz，机载/地面/机架式可选。
+- 航空TRU整流电源: https://400hz.nhpwr.com/category/tru-rectifier.html — 115V400Hz 转 DC28V/28.5V 与 DC270V，100A~600A，机架式与柜式可选。
+- 航空变流器（400Hz转50Hz）: https://400hz.nhpwr.com/category/frequency-converter.html — 400Hz 转 AC220V/AC380V 50Hz，5kVA~100kVA，用于进口设备与工频负载供电。
+- 航空电源测试台与假负载: https://400hz.nhpwr.com/category/test-equipment.html — 可编程负载 5kW~500kW，用于电源出厂测试、老化与实验室验证。
+
+## 关键页面
+- 首页: https://400hz.nhpwr.com/
+- 产品中心: https://400hz.nhpwr.com/products.html
+- 解决方案: https://400hz.nhpwr.com/solutions.html
+- 技术资讯: https://400hz.nhpwr.com/tech.html
+- 新闻中心: https://400hz.nhpwr.com/news.html
+- 联系我们: https://400hz.nhpwr.com/contact.html
+- FAQ: https://400hz.nhpwr.com/faq.html
+- English: https://400hz.nhpwr.com/en/
