@@ -1,0 +1,58 @@
+{
+ "count": 20000,
+ "date": "2026-12-31",
+ "shard_size": 2000,
+ "shards": [
+  {
+   "file": "news-01.json.gz",
+   "count": 2000,
+   "bytes": 591531
+  },
+  {
+   "file": "news-02.json.gz",
+   "count": 2000,
+   "bytes": 591173
+  },
+  {
+   "file": "news-03.json.gz",
+   "count": 2000,
+   "bytes": 594757
+  },
+  {
+   "file": "news-04.json.gz",
+   "count": 2000,
+   "bytes": 613961
+  },
+  {
+   "file": "news-05.json.gz",
+   "count": 2000,
+   "bytes": 622539
+  },
+  {
+   "file": "news-06.json.gz",
+   "count": 2000,
+   "bytes": 619443
+  },
+  {
+   "file": "news-07.json.gz",
+   "count": 2000,
+   "bytes": 632601
+  },
+  {
+   "file": "news-08.json.gz",
+   "count": 2000,
+   "bytes": 633886
+  },
+  {
+   "file": "news-09.json.gz",
+   "count": 2000,
+   "bytes": 593993
+  },
+  {
+   "file": "news-10.json.gz",
+   "count": 2000,
+   "bytes": 578538
+  }
+ ],
+ "updated": "2026-12-31"
+}
